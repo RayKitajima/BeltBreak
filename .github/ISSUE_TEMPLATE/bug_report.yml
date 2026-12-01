@@ -1,0 +1,35 @@
+name: Bug report
+description: Report a problem in BeltBreak
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: Select BeltBreak in Applications and choose File > Get Info.
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+    validations:
+      required: true
+  - type: input
+    id: watch
+    attributes:
+      label: Apple Watch model and where you carry it
+      description: For example "Series 9, clipped to the belt". Leave empty if no Watch is registered.
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened, and what you expected
+      description: Leave out anything private from screenshots and logs.
+    validations:
+      required: true
