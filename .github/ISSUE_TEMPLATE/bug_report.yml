@@ -19,7 +19,7 @@ body:
     id: watch
     attributes:
       label: Apple Watch model and where you carry it
-      description: For example "Series 9, clipped to the belt". Leave empty if no Watch is registered.
+      description: For example "Series 9, on the wrist". Leave empty if no Watch is registered.
   - type: textarea
     id: steps
     attributes:

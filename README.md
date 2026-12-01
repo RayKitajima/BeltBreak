@@ -8,7 +8,7 @@ This repository distributes the app and is the place to report problems. Downloa
 
 Most break reminders run on a clock: they interrupt you on schedule whether or not you already got up, and
 you have to tell them when you took a break. BeltBreak watches whether you are actually at your desk.
-Your Mac listens for the Bluetooth signal of the Apple Watch clipped to your belt and combines its strength with
+Your Mac listens for the Bluetooth signal of the Apple Watch you're wearing and combines its strength with
 keyboard and mouse activity. While you sit, the timer runs. When you walk away for a couple of minutes, that
 counts as a break and the timer goes back to zero. There is nothing to press.
 
@@ -27,7 +27,8 @@ The interface is in English and Japanese.
 
 - macOS 27.0 or later
 - A Mac with Apple silicon
-- An Apple Watch, carried on you while you work (the app is designed for a Watch clipped to your belt).
+- An Apple Watch, carried on you while you work. Wear the Watch on your wrist as usual; clipped to a belt works too,
+  which is where the name comes from.
   Without a registered Watch the app still works, from keyboard and mouse activity alone.
 
 ## Installation
