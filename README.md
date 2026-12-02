@@ -51,12 +51,18 @@ shasum -a 256 -c BeltBreak-<version>.dmg.sha256
 ## What it can and cannot tell
 
 BeltBreak measures signal strength, not distance or posture. It learns what the signal looks like while you
-type, and compares against that.
+type, and compares against that. It also counts you as seated while the Watch is received as densely as it
+is at the desk, so the timer keeps running while you sit near the Mac without using it (reading, for example).
 
 - If you leave the Watch on the desk and walk away, the app notices that the signal has stopped moving and
-  treats it as being away, about five minutes after your last input.
-- Sitting very still without touching the Mac for several minutes can pause the timer, and in some cases count
-  as being away.
+  treats it as being away, about an hour after your last input. Until then it counts the time as seated, and
+  stops reminding after three reminders without input. If you often take the Watch off, set “When you’re
+  not using the Mac” to “Stop counting” in Settings: the hour becomes five minutes, and in exchange the
+  timer can also stop after five minutes while you sit still without using the Mac.
+- While you stay close to the Mac (the next desk, the same room), the timer can keep running although you
+  left your seat.
+- Sitting very still without touching the Mac for more than an hour can pause the timer, and in some cases
+  count as being away.
 - A break is recognized about two minutes after your last input at the earliest.
 - Bluetooth advertisements do not identify their owner. Check that the Watch you register is yours.
 
