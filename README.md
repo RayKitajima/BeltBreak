@@ -70,8 +70,8 @@ on your Mac. The optional detailed log (off by default) is written only to
 
 ## Reporting a problem
 
-Open an [issue](https://github.com/RayKitajima/BeltBreak/issues) and include the app version (select BeltBreak in
-`Applications` and choose File > Get Info), your macOS version, your Apple Watch model, and the steps that lead to the problem.
+Open an [issue](https://github.com/RayKitajima/BeltBreak/issues) and include the app version (shown under About at
+the bottom of BeltBreak's Settings), your macOS version, your Apple Watch model, and the steps that lead to the problem.
 Do not attach screenshots or logs that show private information.
 
 Copyright © 2026 Ray Kitajima.
